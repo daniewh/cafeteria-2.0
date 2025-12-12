@@ -1,0 +1,74 @@
+
+* {
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* codigos para a pagina toda */
+body {
+    font-family: 'Playfair Display', serif;
+    background-color: #f8f1e1;
+    color: #4e4e4e;
+    line-height: 1.6;
+}
+
+/* Estilização do cabeçalho */
+header {
+    background-color: #5D4037;
+    padding: 20px 0;
+    text-align: center;
+    color: white;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+/* Estilização dos títulos */
+h2 {
+    color: #5D4037;
+    font-size: 2rem;
+    margin: 20px 0 10px 0;
+    border-bottom: 2px solid #5D4037;
+    padding-bottom: 5px;
+}
+
+/* Estilização das listas dos itens do cardapio */
+ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+ul li {
+    font-size: 1.2rem;
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+    margin: 5px 0;
+    display: flex;
+    justify-content: space-between; /* Alinha os itens com o preço ao lado */
+    align-items: center;
+}
+
+ul li span {
+    font-weight: bold;
+    color: #8a5e3e; 
+}
+
+/* Adicionando um hover nos itens */
+ul li:hover {
+    background-color: #f0e1c6; /* Cor de fundo ao passar o mouse */
+    cursor: pointer;
+}
+
+/* Estilizando o corpo principal */
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Criando uma separação entre as seções */
+main div {
+    margin-bottom: 40px;
+}
